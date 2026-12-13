@@ -157,7 +157,7 @@ const products = [
     ],
   },
   {
-    name: "Movie DNA",
+    name: "Clementine",
     status: "Upcoming",
     category: "Entertainment Data",
     href: "#",
@@ -488,6 +488,23 @@ export default function HomePage() {
                           Paste your raw content, pick a template, and export Outlook-ready PNG images in seconds. Built for teams sending weekly updates, launch emails, and progress reports.
                         </p>
                       </motion.a>
+                      <motion.div
+                        animate={{ scale: [1, 1.025, 1], boxShadow: ["0 0 0px rgba(124,58,237,0)", "0 0 18px rgba(124,58,237,0.30)", "0 0 0px rgba(124,58,237,0)"] }}
+                        transition={{ duration: 2.8, repeat: Infinity, ease: "easeInOut", delay: 2.7 }}
+                        className="block rounded-[24px] border p-4"
+                        style={{ borderColor: "rgba(124,58,237,0.45)", background: "color-mix(in srgb, var(--surface-soft) 85%, rgba(124,58,237,0.12))" }}
+                      >
+                        <div className="flex items-start justify-between gap-4">
+                          <div>
+                            <div className="text-sm font-semibold sm:text-base">Clementine</div>
+                            <div className="mt-1 text-xs sm:text-sm" style={{ color: "var(--text-secondary)" }}>Movies · Coming soon</div>
+                          </div>
+                          <StatusPill>Upcoming</StatusPill>
+                        </div>
+                        <p className="mt-3 text-sm leading-6" style={{ color: "var(--text-secondary)" }}>
+                          A movies app in the lab, exploring films through structured signals, identity, and taste, with a more personal and data-led lens.
+                        </p>
+                      </motion.div>
                     </div>
                   </motion.div>
                 ) : null}
